@@ -1,0 +1,546 @@
+/*____________________________________________{Genral Ruls}____________________________________________*/
+img {
+  width: 100%;
+}
+.contenr {
+  width: 70%;
+  /* background-color: aqua; */
+  margin: auto;
+}
+body ,html {
+  margin: 0;
+  padding: 0;
+}
+html {
+  height: 100%;
+}
+.address h2 {
+  margin-top: 100px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 35px;
+}
+.address p {
+  /* background-color: aqua; */
+  color: gray;
+  width: 40%;
+  margin: auto;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+}
+.address {
+  margin-top: 5%;
+  /* background-color: brown; */
+}
+.claer {
+  clear: both;
+}
+p,h1,h2,h3,h4,h5,h6 {
+  font-family: "Inter", sans-serif;
+}
+a{
+  text-decoration: none;
+  color: #99A1AF ;
+}
+ul{
+  list-style-type: none;
+  padding-left: 0;
+}
+/*____________________________________________{Section1}____________________________________________*/
+.section1 {
+  margin-block: 5%;
+}
+.content-section1 {
+  width: 42%;
+  display: inline-block;
+  margin-inline: 10px;
+  vertical-align: middle;
+}
+h1 {
+  width: 80%;
+  font-family: "Inter", sans-serif;
+  font-size: 65px;
+  font-weight: 700;
+}
+.content-section1 p {
+  color: gray;
+  font-size: 22px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+.hero-img {
+  /* background-color: aqua; */
+  width: 49%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.hero-img img {
+  margin-inline: 15%;
+  width: 60%;
+  border-radius: 5%;
+  -webkit-border-radius: 5%;
+  -moz-border-radius: 5%;
+  -ms-border-radius: 5%;
+  -o-border-radius: 5%;
+}
+.b1 button {
+  color: white;
+  background-color: black;
+  border: 1px solid black;
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+  font-size: 20px;
+  padding-block: 20px;
+  padding-inline: 30px;
+}
+.b2 button {
+  color: black;
+  background-color: white;
+  border: 3px solid #c4c4c4;
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+  font-size: 20px;
+  padding-block: 20px;
+  padding-inline: 30px;
+}
+.b1 {
+  display: inline-block;
+  margin-block: 20px;
+  margin-right: 20px;
+}
+.b2 {
+  display: inline-block;
+  margin-block: 20px;
+}
+/*____________________________________________{Section2}____________________________________________*/
+.card {
+  height: 1000px;
+  margin-top: 100px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  border-radius: 25px;
+  -webkit-border-radius: 25px;
+  -moz-border-radius: 25px;
+  -ms-border-radius: 25px;
+  -o-border-radius: 25px;
+}
+.cards {
+  width: 100%;
+  /* background-color: aqua; */
+}
+.blue-card {
+  background-color: #dbeafe;
+  /* display: inline-block; */
+  float: left;
+  width: 26%;
+  height: 350px;
+  border: 1px solid #155dfc;
+  padding-inline: 30px;
+}
+.green-card {
+  background-color: #d0fae5;
+  /* display: inline-block; */
+  float: left;
+  width: 26%;
+  height: 350px;
+  margin-left: 50px;
+  border: 1px solid #009966;
+  padding-inline: 30px;
+}
+.purple-card {
+  background-color: #f3e8ff;
+  /* display: inline-block; */
+  float: left;
+  width: 26%;
+  height: 350px;
+  margin-left: 50px;
+  border: 1px solid plum;
+  padding-inline: 30px;
+}
+.icon-one {
+  width: 0px;
+  height: 0px;
+  background-color: white;
+  border: solid 40px #155dfc;
+  border-radius: 20%;
+  -webkit-border-radius: 20%;
+  -moz-border-radius: 20%;
+  -ms-border-radius: 20%;
+  -o-border-radius: 20%;
+  margin: auto;
+  margin-block: 50px;
+}
+.icon-one-1 {
+  width: 0px;
+  height: 0px;
+  background-color: #155dfc;
+  border: solid 20px white;
+  border-radius: 20%;
+  -webkit-border-radius: 20%;
+  -moz-border-radius: 20%;
+  -ms-border-radius: 20%;
+  -o-border-radius: 20%;
+  margin: -20px -20px;
+}
+.icon-tow {
+  width: 0px;
+  height: 0px;
+  background-color: white;
+  border: solid 40px #009966;
+  border-radius: 20%;
+  -webkit-border-radius: 20%;
+  -moz-border-radius: 20%;
+  -ms-border-radius: 20%;
+  -o-border-radius: 20%;
+  margin: auto;
+  margin-block: 50px;
+}
+.icon-tow-2 {
+  width: 0px;
+  height: 0px;
+  background-color: #009966;
+  border: solid 20px white;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  margin: -20px -20px;
+}
+.icon-three {
+  width: 0px;
+  height: 0px;
+  background-color: white;
+  border: solid 40px #9810fa;
+  border-radius: 15%;
+  -webkit-border-radius: 15%;
+  -moz-border-radius: 15%;
+  -ms-border-radius: 15%;
+  -o-border-radius: 15%;
+  margin: auto;
+  margin-block: 50px;
+}
+.icon-three-3 {
+  width: 0px;
+  height: 0px;
+  background-color: #9810fa;
+  border: solid 20px white;
+  border-radius: 20%;
+  -webkit-border-radius: 15%;
+  -moz-border-radius: 20%;
+  -ms-border-radius: 20%;
+  -o-border-radius: 20%;
+  margin: -20px -20px;
+}
+/*____________________________________________{Section3}____________________________________________*/
+.section3 {
+  margin-block: 5%;
+}
+.gym-img {
+  width: 45%;
+  float: left;
+  vertical-align: middle;
+}
+.gym-img img {
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.content-section3 {
+  margin-left: 70px;
+  width: 45%;
+  float: left;
+  vertical-align: middle;
+}
+.content-section3 h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 35px;
+}
+.detils h3 {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  padding-left: 30px;
+}
+.detils p {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  padding-left: 30px;
+}
+.detils {
+  border-left: 4px solid black;
+}
+/*____________________________________________{Section4}____________________________________________*/
+.section4 {
+  background-color: #f9fafb;
+  padding-bottom: 100px;
+  margin-bottom: 100px;
+}
+.member-card {
+  margin-top: 100px;
+}
+.member-card-one {
+  background-color: #eff6ff;
+  border-radius: 10%;
+  float: left;
+  width: 24%;
+  height: 300px;
+  margin-left: 50px;
+  border: 1px solid #bedbff;
+  padding-inline: 30px;
+}
+.avatar-1 {
+  width: 20%;
+  float: left;
+  vertical-align: middle;
+  margin-top: 10px;
+}
+.avatar-1 img {
+  vertical-align: middle;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.card-titel {
+  width: 60%;
+  margin-block: 0;
+  margin-left: 30px;
+  text-align: left;
+  float: left;
+}
+.member-card-tow {
+  background-color: #ecfdf5;
+  border-radius: 10%;
+  float: left;
+  width: 24%;
+  height: 300px;
+  margin-left: 50px;
+  border: 1px solid #a4f4cf;
+  padding-inline: 30px;
+}
+.avatar-2 {
+  width: 20%;
+  float: left;
+  vertical-align: middle;
+  margin-top: 10px;
+}
+.avatar-2 img {
+  vertical-align: middle;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.member-card-three {
+  background-color: #faf5ff;
+  border-radius: 10%;
+  float: left;
+  width: 24%;
+  height: 300px;
+  margin-left: 50px;
+  border: 1px solid #e9d4ff;
+  padding-inline: 30px;
+  -webkit-border-radius: 10%;
+  -moz-border-radius: 10%;
+  -ms-border-radius: 10%;
+  -o-border-radius: 10%;
+}
+.avatar-3 {
+  width: 20%;
+  float: left;
+  vertical-align: middle;
+  margin-top: 10px;
+}
+.avatar-3 img {
+  vertical-align: middle;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.card-detils p {
+  font-weight: 500;
+  /* line-height: 30px; */
+}
+.gym-detils {
+  background-color: #f1f5f9;
+  margin-top: 80px;
+  width: 100%;
+  padding-block: 5%;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.trainer {
+  float: left;
+  margin-inline: 100px;
+  text-align: center;
+}
+.trainer h3 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 900;
+}
+.trainer p {
+  margin: 0;
+}
+/*____________________________________________{Section5}____________________________________________*/
+label {
+  color: black;
+  font-family: "Inter", sans-serif;
+}
+input {
+  background-color: #f9fafb;
+  height: 30px ;
+  border: 1px solid #b6b5b5;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+::placeholder {
+  color: gray;
+  font-family: "Inter", sans-serif;
+  font-size: medium;
+  font-weight: light;
+}
+.sign-up {
+  margin-top: 100px;
+  padding: 50px 20px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  margin: auto;
+  width: 80%;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+label {
+  font-size: 20px;
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+}
+input,select {
+  width: 90%;
+  padding: 20px 30px;
+  margin-block: 20px;
+}
+.first-name {
+  float: left;
+  width: 50%;
+}
+.last-name input {
+  padding-right: 0;
+  margin-left: 0;
+}
+.first-name input {
+  padding-right: 0;
+}
+.last-name {
+  float: left;
+  width: 49%;
+  padding-right: 10px;
+}
+select{
+  background-color: #f9fafb;
+  font-size: 20px;
+  border: 1px solid rgb(182, 181, 181);
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  width: 96%;
+}
+.fitness-goals input{
+  padding-block: 50px;
+}
+.b3 button {
+  color: white;
+  font-size: x-large;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+    background-color: black;
+    width: 96%;
+    padding: 20px;
+    text-align: center;
+    border: 1px black solid;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+}
+.terms h5{
+  text-align: center;
+  font-weight: 300;
+}
+/*____________________________________________{Footer}____________________________________________*/
+.final-section{
+  margin: 0;
+  background-color: #101828;
+  font-family: "Inter", sans-serif;
+}
+.fitcore{
+  color: white;
+  width: 40%;
+}
+.fitcore p
+{
+color: #99A1AF ;
+}
+.link{
+  float: left;
+  margin: 10px;
+}
+.footer-title{
+  float: left;
+  padding-inline: 10px;
+}
+.footer-title h2{
+  color: white;
+}
+.quick-links{
+  line-height: 30px;
+  width: 25%;
+}
+.contact-info{
+  color: #99A1AF;
+  
+}
+.contact-info h4,p{
+margin: 0;
+line-height: 30px;
+}
+.footer-bar{
+  float: left;
+}
+.footer-bar-links{
+float: right;
+}
+.foot-links{
+  float: left;
+  margin: 10px;
+}
+.footer-bar h5{
+  color: #99a1af;
+}
+
